@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>SEARCH EVENTS</h1>
+  <input type="text" placeholder="Search Events..." class="search-box">
+
+  <div class="event-container">
+
+    <!-- Event 1 -->
+    <div class="event-card">
+      <h3>Event 1</h3>
+      <div class="event-img">Image</div>
+      <p>23-Jan-2025</p>
+      <p>Seats Available: 10</p>
+      <a href="#form1" class="btn">Book Now</a>
+    </div>
+
+    <!-- Event 2 -->
+    <div class="event-card">
+      <h3>Event 2</h3>
+      <div class="event-img">Image</div>
+      <p>23-Jan-2025</p>
+      <p>Seats Available: 10</p>
+      <a href="#form1" class="btn">Book Now</a>
+    </div>
+
+    <!-- Event 3 - Sold Out -->
+    <div class="event-card">
+      <h3>Event 3</h3>
+      <div class="event-img">Image</div>
+      <p>23-Feb-2025</p>
+      <p>Seats Available: 0</p>
+      <button class="btn soldout" disabled>Sold Out</button>
+    </div>
+
+    <!-- Event 4 -->
+    <div class="event-card">
+      <h3>Event 4</h3>
+      <div class="event-img">Image</div>
+      <p>23-March-2025</p>
+      <p>Seats Available: 10</p>
+      <a href="#form1" class="btn">Book Now</a>
+    </div>
+
+    <!-- Event 5 -->
+    <div class="event-card">
+      <h3>Event 5</h3>
+      <div class="event-img">Image</div>
+      <p>23-April-2025</p>
+      <p>Seats Available: 10</p>
+      <a href="#form1" class="btn">Book Now</a>
+    </div>
+
+    <!-- Event 6 - Sold Out -->
+    <div class="event-card">
+      <h3>Event 6</h3>
+      <div class="event-img">Image</div>
+      <p>23-May-2025</p>
+      <p>Seats Available: 0</p>
+      <button class="btn soldout" disabled>Sold Out</button>
+    </div>
+
+    <!-- Event 7 -->
+    <div class="event-card">
+      <h3>Event 7</h3>
+      <div class="event-img">Image</div>
+      <p>23-May-2025</p>
+      <p>Seats Available: 10</p>
+      <a href="#form1" class="btn">Book Now</a>
+    </div>
+
+    <!-- Event 8 -->
+    <div class="event-card">
+      <h3>Event 8</h3>
+      <div class="event-img">Image</div>
+      <p>23-Aug-2025</p>
+      <p>Seats Available: 10</p>
+      <a href="#form1" class="btn">Book Now</a>
+    </div>
+  </div>
+
+  <!-- Booking Form Modal -->
+  <div id="form1" class="modal">
+    <div class="modal-content">
+      <h2>Event 1</h2>
+      <p>Number of available seats: 10</p>
+
+      <div class="form-box">
+        <div class="form-img">Image</div>
+        <div class="form-fields">
+          <label>Name:</label>
+          <input type="text"><br>
+          <label>Email:</label>
+          <input type="email"><br>
+          <label>Phone No.:</label>
+          <input type="tel"><br>
+          <label>Number of seats:</label>
+          <select>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+            <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+
+          </select><br>
+          <label>Name of Attendee :</label>
+          <input type="text"><br>
+        </div>
+      </div>
+
+      <div class="form-buttons">
+        <button>Submit</button>
+        <a href="#" class="cancel">Cancel</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
